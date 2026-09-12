@@ -1,0 +1,17 @@
+# 最低限
+.claude
+.claude/*
+.env
+
+# エディタ固有の設定
+.zed/
+
+# ログファイル
+*.log
+
+# 会話記録他
+_meeting
+_meeting/*
+
+# 削除予備軍
+_trash/*
